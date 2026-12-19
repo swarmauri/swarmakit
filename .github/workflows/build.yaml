@@ -6,6 +6,13 @@ on:
       - master
   workflow_dispatch:
 
+concurrency:
+  group: >-
+    ${{ github.event_name == 'pull_request' && github.run_attempt == 1 &&
+      format('pr-build.yaml-{0}', github.event.pull_request.number) ||
+      format('run-build.yaml-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' && github.run_attempt == 1 }}
+
 jobs:
   build:
     name: Build and Install Repositories
