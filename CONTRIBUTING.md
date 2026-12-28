@@ -178,3 +178,10 @@ To suggest improvements to existing features:
 
 This project is licensed under the [Project License](https://github.com/swarmauri/swarmakit/blob/master/LICENSE).  
 Please ensure that your contributions comply with the terms of the license.
+
+## Shared contribution workflow
+
+See the [swarmauri contribution guide](https://github.com/swarmauri/.github/blob/master/CONTRIBUTING.md)
+for finding an issue, preparing a change and reporting checks. Follow the
+project-specific instructions above wherever they differ. The pull request
+discovery question is optional.
